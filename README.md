@@ -64,8 +64,6 @@ After creating a `screenshots` folder in your repository, add your screenshots u
 
 ## 🎯 Live Demo
 
-**🌐 Live Application:** [Add your deployed Streamlit application URL here]
-
 **🎥 Demo Video:** [https://drive.google.com/file/d/1rOvY0WMWR0I99gNLwTNffIJhPWKLTYJU/view?usp=sharing]
 
 The demonstration will show how Hackathon Copilot converts a problem statement into a complete hackathon execution strategy.
