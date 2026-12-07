@@ -189,6 +189,11 @@ Hackathon Copilot addresses this challenge by encouraging teams to focus on a re
 ## 👥 Contributors
 
 Developed as a hackathon project by our team.
+Ramanaboina Rohitha
+Paleti Jahnaviramya
+Racahbanti Geetharani
+Pidaparthi Suchitha
+Pokala Varshitha
 
 ---
 
